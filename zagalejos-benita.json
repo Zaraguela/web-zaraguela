@@ -1,0 +1,14 @@
+{
+  "nombre": "BENITA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 65,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Verde como los naranjos de la huerta. BENITA combina un bordado de florecillas sobre verde pistacho con volantes en verde oliva y una puntilla ancha que vuela en cada vuelta. BENITA huele a azahar ...",
+  "fotos": [
+    "fotos/BENITA.jpg",
+    "fotos/BENITA BACK.jpg"
+  ]
+}
