@@ -25,6 +25,7 @@ NUEVO = ("var b=f.querySelector('button[type=submit]'),m=f.querySelector('[data-
 
 FIN_LISTA = '</ul></div><div class="space-y-3">'
 FALTRIQUERA = '<li class="flex items-start gap-3"><span class="w-1.5 h-1.5 rounded-full bg-brand-wine mt-2 flex-shrink-0"></span>Incluye faltriquera a juego</li>'
+ELIGE = FALTRIQUERA.replace('Incluye faltriquera a juego', 'Pico y delantal a tu elección: tenemos muchos para combinar')
 
 TEXTOS = [
     ('Taller propio 100% artesanal en Murcia. Piezas únicas hechas a mano.', 'Taller propio en Murcia. Piezas únicas, con detalles hechos a mano.'),
@@ -121,6 +122,8 @@ for f in glob.glob(os.path.join(RAIZ, 'public', '*.html')):
         lista = t[t.find('Características</h3>'):t.find(FIN_LISTA)]
         if 'faltriquera' not in lista.lower():
             t = t.replace(FIN_LISTA, FALTRIQUERA + FIN_LISTA, 1)
+        if 'a tu elección' not in lista:
+            t = t.replace(FIN_LISTA, ELIGE + FIN_LISTA, 1)
     if t != s:
         open(f, 'w', encoding='utf-8').write(t); n += 1
 print('Retoques aplicados en', n, 'páginas')
