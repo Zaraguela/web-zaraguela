@@ -34,6 +34,17 @@ TEXTOS = [
     ('>Taller Propio</h3>', '>Taller propio</h3>'),
     ('100% artesanal. Cada zagalejo es cortado y cosido en nuestro taller de Murcia con técnicas tradicionales.', 'Cada zagalejo se corta y se cose en nuestro taller de Murcia, con técnicas tradicionales.'),
     ('Cada pieza es única y está hecha a mano en nuestro taller de Murcia.', 'Cada pieza es única y está confeccionada en nuestro taller de Murcia.'),
+    # 29-nov: erratas, "Artesanía de hoy" y todo en femenino (nosotras)
+    ('Artesanía Pura', 'Artesanía de hoy'),
+    ('Tú escoge telas', 'Tú escoges telas'),
+    ('adaptádonos', 'adaptándonos'),
+    ('nuestro taller Con técnicas', 'nuestro taller, con técnicas'),
+    ('Sobre Nosotros', 'Sobre nosotras'),
+    ('Sobre nosotros —', 'Sobre nosotras —'),
+    ('Nosotros lo hacemos realidad', 'Nosotras lo hacemos realidad'),
+    ('Nosotros damos forma', 'Nosotras damos forma'),
+    ('Nosotros lo confeccionamos', 'Nosotras lo confeccionamos'),
+    ('Contacta con nosotros', 'Contacta con nosotras'),
 ]
 
 # ---------- FOTOS: versión ligera para mostrar, original intacto para ampliar ----------
