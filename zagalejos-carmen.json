@@ -1,0 +1,24 @@
+{
+  "nombre": "CARMEN",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180",
+  "orden": 75,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Rosas de otoño sobre fondo burdeos. CARMEN lleva un estampado de flores en tonos tostados, volantes rematados con puntilla ancha y cinta burdeos, y un pico y un delantal en burdeos con puntilla camel. Cálida y señorial, de las que piden una tarde al sol desperfollando panochas.",
+  "caracteristicas": [
+    "Zagalejo de flores en tonos tostados sobre fondo burdeos",
+    "Dos volantes del mismo estampado de la falda con puntilla ancha de bolillo en algodón crudo y cinta burdeos pasada",
+    "Remate de volante con piculina en color camel",
+    "Delantal burdeos con nervios y puntilla con su entredós a juego en bolillo de algodón color camel",
+    "Pico burdeos con entredós y puntilla de bolillo de algodón en camel"
+  ],
+  "fotos": [
+    "fotos/CARMEN.jpg",
+    "fotos/CARMEN Back.jpg",
+    "fotos/CARMEN Espalda Close Up.jpg",
+    "fotos/Carmen Detalle.jpg",
+    "fotos/CARMEN más detalle.jpg"
+  ]
+}
