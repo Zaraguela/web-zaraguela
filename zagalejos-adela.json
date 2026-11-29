@@ -1,0 +1,12 @@
+{
+  "nombre": "ADELA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 55,
+  "destacado": false,
+  "oculto": false,
+  "fotos": [
+    "fotos/ADELA 3.jpg"
+  ]
+}
