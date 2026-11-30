@@ -1,5 +1,5 @@
 {
-  "nombre": "Negrilla Burdeos",
+  "nombre": "NEGRILLA BURDEOS",
   "categoria": "Zaragüeles",
   "estado": "Disponible",
   "precio": "60€",
@@ -13,7 +13,7 @@
     "Tejido en 100% algodón"
   ],
   "fotos": [
-    "img_5734-1791484699905.jpg",
-    "dsc_5836.jpg"
+    "fotos/img_5734-1791484699905.jpg",
+    "fotos/dsc_5836.jpg"
   ]
 }
