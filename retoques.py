@@ -4,6 +4,7 @@
 - Zagalejos: añade "Incluye faltriquera a juego" a las características (si no la mencionan ya).
 - Textos generales: sin "100% artesanal" ni "hecho a mano".
 - Menú: enlace a la página "Regala un zagalejo" (regala.html).
+- Picos: también se nombra "punta" (título, descripción para Google y presentación).
 - Fotos: la web muestra una versión ligera; al tocar la foto se abre el ORIGINAL intacto.
   Los originales nunca se modifican.
 """
@@ -114,6 +115,16 @@ MENU = [
      'href="guertanicas.html">Güertanicas</a><a class="block text-sm text-brand-cream/60 hover:text-brand-gold transition-colors" href="regala.html">Regala un zagalejo</a></div></div>'),
 ]
 
+# 30-nov: "pico" o "punta" para que Google encuentre los picos con las dos palabras
+META_VIEJA = '<meta name="description" content="Los zagalejos de la agüela. Taller propio en Murcia. Piezas únicas, con detalles hechos a mano. Tú eliges telas y detalles.">'
+PICOS_PAGINA = [
+    ('<title>Picos — Zaragüela</title>', '<title>Picos y puntas de huertana — Zaragüela</title>'),
+    (META_VIEJA, '<meta name="description" content="Picos de huertana (también llamados puntas) hechos en nuestro taller de Murcia, con su puntilla. Combínalos con tu zagalejo y tu delantal para el Bando de la Huerta.">'),
+    ('<p class="text-brand-gold uppercase tracking-[0.3em] text-xs">Güertanas</p></div></section>',
+     '<p class="text-brand-gold uppercase tracking-[0.3em] text-xs">Güertanas</p><p class="text-brand-brown/70 max-w-2xl mx-auto mt-6 leading-relaxed">El pico, o la punta, como también se le llama en la huerta, es la pieza que viste los hombros de la güertana. Lo cortamos en triángulo y lo rematamos con su puntilla. Elige el tuyo para combinarlo con tu zagalejo.</p></div></section>'),
+]
+FICHA_PICO_META = '<meta name="description" content="Pico de huertana (punta) hecho en nuestro taller de Murcia, con su puntilla. Combínalo con tu zagalejo y tu delantal.">'
+
 MAPA = preparar_fotos()
 
 n = 0
@@ -134,6 +145,12 @@ for f in glob.glob(os.path.join(RAIZ, 'public', '*.html')):
             t = t.replace(FIN_LISTA, FALTRIQUERA + FIN_LISTA, 1)
         if 'a tu elección' not in lista:
             t = t.replace(FIN_LISTA, ELIGE + FIN_LISTA, 1)
+    nombre = os.path.basename(f)
+    if nombre == 'picos.html':
+        for viejo, nuevo in PICOS_PAGINA:
+            t = t.replace(viejo, nuevo)
+    elif nombre.startswith('picos-'):
+        t = t.replace(META_VIEJA, FICHA_PICO_META).replace(' — Zaragüela</title>', ' · Pico de huertana — Zaragüela</title>', 1)
     if t != s:
         open(f, 'w', encoding='utf-8').write(t); n += 1
 print('Retoques aplicados en', n, 'páginas')
