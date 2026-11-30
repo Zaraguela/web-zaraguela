@@ -3,6 +3,7 @@
 - Email de contacto visible: hola@zaraguela.es
 - Zagalejos: añade "Incluye faltriquera a juego" a las características (si no la mencionan ya).
 - Textos generales: sin "100% artesanal" ni "hecho a mano".
+- Menú: enlace a la página "Regala un zagalejo" (regala.html).
 - Fotos: la web muestra una versión ligera; al tocar la foto se abre el ORIGINAL intacto.
   Los originales nunca se modifican.
 """
@@ -104,13 +105,22 @@ function close(){ov.remove();document.removeEventListener('keydown',esc);}functi
 ov.onclick=function(ev){if(ev.target===ov||ev.target.closest('button'))close();};document.addEventListener('keydown',esc);document.body.appendChild(ov);});
 })();</script>"""
 
+MENU = [
+    ('href="guertanicas.html">Güertanicas</a><a href="https://www.instagram.com/zaraguela"',
+     'href="guertanicas.html">Güertanicas</a><a class="text-brand-wine hover:text-brand-brown transition-colors text-sm uppercase tracking-wider font-semibold whitespace-nowrap" href="regala.html">Regala</a><a href="https://www.instagram.com/zaraguela"'),
+    ('<a class="py-2 font-medium" href="guertanicas.html">Güertanicas</a>',
+     '<a class="py-2 font-medium" href="guertanicas.html">Güertanicas</a><a class="py-2 font-medium text-brand-wine" href="regala.html">Regala un zagalejo</a>'),
+    ('href="guertanicas.html">Güertanicas</a></div></div>',
+     'href="guertanicas.html">Güertanicas</a><a class="block text-sm text-brand-cream/60 hover:text-brand-gold transition-colors" href="regala.html">Regala un zagalejo</a></div></div>'),
+]
+
 MAPA = preparar_fotos()
 
 n = 0
 for f in glob.glob(os.path.join(RAIZ, 'public', '*.html')):
     s = open(f, encoding='utf-8').read()
     t = s.replace(VIEJO, NUEVO).replace('zaraguela@icloud.com', EMAIL)
-    for viejo, nuevo in TEXTOS:
+    for viejo, nuevo in TEXTOS + MENU:
         t = t.replace(viejo, nuevo)
     if MAPA:
         for orig, ligera in MAPA.items():
