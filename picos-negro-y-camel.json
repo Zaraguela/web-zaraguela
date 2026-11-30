@@ -1,5 +1,5 @@
 {
-  "nombre": "NEGRO y CAMEL",
+  "nombre": "NEGRO Y CAMEL",
   "categoria": "Picos",
   "estado": "Disponible",
   "precio": "50€",
@@ -13,8 +13,8 @@
     "A juego con el delantal Negro y Camel"
   ],
   "fotos": [
-    "img_5804.jpg",
-    "pico_y_delantal_negro_camel_1.jpg",
-    "detalle_pico_y_delantal_negro_camel.jpg"
+    "fotos/img_5804.jpg",
+    "fotos/pico_y_delantal_negro_camel_1.jpg",
+    "fotos/detalle_pico_y_delantal_negro_camel.jpg"
   ]
 }
