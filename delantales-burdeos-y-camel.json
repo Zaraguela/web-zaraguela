@@ -1,5 +1,5 @@
 {
-  "nombre": "BURDEOS y CAMEL",
+  "nombre": "BURDEOS Y CAMEL",
   "categoria": "Delantales",
   "estado": "Disponible",
   "precio": "50€",
@@ -14,8 +14,8 @@
     "A juego con el pico Burdeos y Camel"
   ],
   "fotos": [
-    "delantal_burdeos_camel_estilo.jpg",
-    "pico_y_delantal_burdeos_camel-1792265903671.jpg",
-    "delantal_burdeos_camel.jpg"
+    "fotos/delantal_burdeos_camel_estilo.jpg",
+    "fotos/pico_y_delantal_burdeos_camel-1792265903671.jpg",
+    "fotos/delantal_burdeos_camel.jpg"
   ]
 }
