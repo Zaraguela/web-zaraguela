@@ -120,8 +120,6 @@ META_VIEJA = '<meta name="description" content="Los zagalejos de la agüela. Tal
 PICOS_PAGINA = [
     ('<title>Picos — Zaragüela</title>', '<title>Picos y puntas de huertana — Zaragüela</title>'),
     (META_VIEJA, '<meta name="description" content="Picos de huertana (también llamados puntas) hechos en nuestro taller de Murcia, con su puntilla. Combínalos con tu zagalejo y tu delantal para el Bando de la Huerta.">'),
-    ('<p class="text-brand-gold uppercase tracking-[0.3em] text-xs">Güertanas</p></div></section>',
-     '<p class="text-brand-gold uppercase tracking-[0.3em] text-xs">Güertanas</p><p class="text-brand-brown/70 max-w-2xl mx-auto mt-6 leading-relaxed">El pico, o la punta, como también se le llama en la huerta, es la pieza que viste los hombros de la güertana. Lo cortamos en triángulo y lo rematamos con su puntilla. Elige el tuyo para combinarlo con tu zagalejo.</p></div></section>'),
 ]
 FICHA_PICO_META = '<meta name="description" content="Pico de huertana (punta) hecho en nuestro taller de Murcia, con su puntilla. Combínalo con tu zagalejo y tu delantal.">'
 
