@@ -1,0 +1,20 @@
+{
+  "nombre": "ROSA JASPEADO",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 57,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Elaborado en tejido rosa jaspeado, suave y alegre, con una puntilla de bolillo teñida al mismo tono que lo envuelve de una sola pieza, sin cortes de color. Un pico delicado que ilumina la cara y da un aire fresco a los zagalejos en blancos, crudos y flores.",
+  "caracteristicas": [
+    "Tejido 65% Poliéster - 35% Lino",
+    "Puntilla de bolillo al tono, en algodón 100 %",
+    "Combina con zagalejos en blancos, crudos y estampados de flores"
+  ],
+  "fotos": [
+    "fotos/Rosa y Rosario 1.jpg",
+    "fotos/pico-rosa-jaspeado-al-tono1.jpg",
+    "fotos/pico-rosa-jaspeado-al-tono.jpg"
+  ]
+}
