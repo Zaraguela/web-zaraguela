@@ -1,0 +1,20 @@
+{
+  "nombre": "BEIGE",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 30,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Elaborado en 100% lino en tonos naturales, sereno y luminoso, rematado con una puntilla de bolillo ancha que dibuja el triángulo a la espalda y lo enmarca con un entredos. Un pico que lo combina todo: va igual de bien con un zagalejo azul de diario que con el más alegre de flores. Disponible en piedra y en beige, para que elijas el que mejor vaya con el tuyo.",
+  "caracteristicas": [
+    "Tejido 100 % lino",
+    "Puntilla y entredós de bolillo en algodón 100 %",
+    "Disponible en color piedra o beige"
+  ],
+  "fotos": [
+    "fotos/Pico Beige -1.jpg",
+    "fotos/Pico piedra-1.jpg",
+    "fotos/PICO Y DELANTAL PIEDRA.jpg"
+  ]
+}
