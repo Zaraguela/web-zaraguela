@@ -6,6 +6,12 @@
   "orden": 40,
   "destacado": false,
   "oculto": false,
+  "descripcion": "Elaborado en un tejido azul jaspeado, enmarcado con un entredós y rematado con una puntilla de bolillo ancha en tono beige. Este pico resulta fresco y luminoso, es el compañero perfecto para los zagalejos en azules y blancos, y le da un punto de color suave a los más claros.",
+  "caracteristicas": [
+    "Tejido 65% Poliéster  - 35% Lino",
+    "Puntilla y entredós de bolillo en algodón 100 %",
+    "Combina con zagalejos en tonos azules y crudos"
+  ],
   "fotos": [
     "fotos/DSC_5948.jpeg",
     "fotos/pico-azul-jaspeado-y-beige-1.jpg",
