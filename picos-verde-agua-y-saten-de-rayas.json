@@ -1,0 +1,17 @@
+{
+  "nombre": "VERDE AGUA Y SATÉN DE RAYAS",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 50,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Dos picos pensados para el delantal camel: uno en lino verde agua y otro en satén de rayas. Elige el tuyo.",
+  "fotos": [
+    "fotos/Pico.jpg",
+    "fotos/delantal-camel-y-pico-verde-agua-y-camel.jpg",
+    "fotos/delantal-camel-y-pico-saten-rayas-close-up.jpg",
+    "fotos/delantal-camel-y-pico-saten-rayas.jpg",
+    "fotos/Pico Satén.jpg"
+  ]
+}
