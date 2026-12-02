@@ -1,0 +1,16 @@
+{
+  "nombre": "AZUL Y BEIGE",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 40,
+  "destacado": false,
+  "oculto": false,
+  "fotos": [
+    "fotos/DSC_5948.jpeg",
+    "fotos/pico-azul-jaspeado-y-beige-1.jpg",
+    "fotos/pico-azul-jaspeado-y-beige-close-up.jpg",
+    "fotos/pico-azul-jaspeado-y-beige-close-up-1.jpg",
+    "fotos/DSC_5959A.jpeg"
+  ]
+}
