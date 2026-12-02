@@ -6,7 +6,13 @@
   "orden": 50,
   "destacado": false,
   "oculto": false,
-  "descripcion": "Dos picos pensados para el delantal camel: uno en lino verde agua y otro en satén de rayas. Elige el tuyo.",
+  "descripcion": "Dos picos pensados para acompañar al delantal camel, cada uno con su carácter. El de lino verde agua es fresco y sereno, rematado con puntilla y entredós de bolillo en tono camel. El de satén de rayas tiene un brillo suave que cambia con la luz, con su puntilla al tono. Uno para el día, otro para lucirse: elige el tuyo.",
+  "caracteristicas": [
+    "Pico verde agua en 100 % lino",
+    "Pico de satén de rayas ",
+    "Ambos elaborados con puntilla y entredós de bolillo color camel en algodón 100 %",
+    "Pensados para combinar con el delantal camel o a tu gusto, tú eliges"
+  ],
   "fotos": [
     "fotos/Pico.jpg",
     "fotos/delantal-camel-y-pico-verde-agua-y-camel.jpg",
