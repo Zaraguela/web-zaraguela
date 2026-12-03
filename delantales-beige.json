@@ -1,0 +1,25 @@
+{
+  "nombre": "BEIGE",
+  "categoria": "Delantales",
+  "estado": "Disponible",
+  "precio": "50",
+  "orden": 30,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Lino en tono beige, con nervios, vainicas y entredoses de bolillo, rematado con puntilla ancha y sus esquinas redondeadas. Es el delantal que lo combina todo, y por eso le damos tantas vueltas: en uno lo adornamos con piculina en burdeos y beige, en otro con un entredós de tejido siempre a juego con el zagalejo elegido, y en otro con cola de ratón trenzada junto al entredós. Nunca hay dos iguales: elige el detalle que más te guste o pídenos el tuyo.",
+  "caracteristicas": [
+    "Tejido 100 % lino en color beige",
+    "Nervios y vainicas",
+    "Entredoses y puntilla de bolillo en algodón 100 %",
+    "Detalle a elegir: piculina, entredós de tejido estampado o cola de ratón"
+  ],
+  "fotos": [
+    "fotos/DELANTAL BEIGE ESTILO.jpg",
+    "fotos/DELANTAL BEIGE.jpg",
+    "fotos/DELANTAL BEIGE Y PICO.jpg",
+    "fotos/DELANTAL BEIGE CLOSE UP.jpg",
+    "fotos/DELANTAL BEIGE CON DETALLE TEJIDO.jpg",
+    "fotos/DELANTAL BEIGE CON DETALLE.jpg",
+    "fotos/DELANTAL BEIGE CON DETALLE CLOSE UP.jpg"
+  ]
+}
