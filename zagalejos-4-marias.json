@@ -1,0 +1,26 @@
+{
+  "nombre": "4 MARÍAS",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 5,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Dicen que donde hay cuatro Marías… ¡hay peligro! Cuatro zagalejos nacidos de las mismas telas: verde agua, flores en tonos suaves, cuadros verde agua y camel, y rayas beige. Los hemos combinado de cuatro maneras distintas, y cada uno tiene su propio carácter. Elige tu María, o pídenos una combinación nueva.",
+  "caracteristicas": [
+    "Zagalejo en verde agua, flores, cuadros verde agua y camel, y rayas beige, combinados a tu gusto",
+    "Volantes rematados con puntilla y piculina camel",
+    "Delantal y pico a elegir: verde agua, mostaza o crudo, con nervios, entredoses y puntilla de bolillo"
+  ],
+  "fotos": [
+    "fotos/IMG_5440.JPG",
+    "fotos/IMG_5556.JPG",
+    "fotos/IMG_5523.JPG",
+    "fotos/IMG_5496.JPG",
+    "fotos/DSC_6057.jpeg",
+    "fotos/IMG_5599.JPG",
+    "fotos/DSC_6007.jpeg",
+    "fotos/IMG_5492.JPG",
+    "fotos/IMG_5491.JPG"
+  ]
+}
