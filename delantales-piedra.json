@@ -1,0 +1,20 @@
+{
+  "nombre": "PIEDRA",
+  "categoria": "Delantales",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 40,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Lino en color piedra, sereno y natural, con su pliegue en la cintura, nervios y vainicas que lo recorren de lado a lado. Lo que cambia es el remate: lo hacemos con puntilla de bolillo, con puntilla de algodón mercerizado de brillo suave, o con una puntilla bicolor en blanco y camel que le da un aire más fresco. Un delantal que va con todo y que, como siempre, nunca sale igual dos veces.",
+  "caracteristicas": [
+    "Elaborado en tejido 100 % lino en color piedra",
+    "Detalles de nervios y vainicas",
+    "Entredoses y puntilla a elegir: bolillo, algodón mercerizado o bicolor blanco y camel; ¡tú eliges!"
+  ],
+  "fotos": [
+    "fotos/PICO Y DELANTAL PIEDRA ESTILO-2.jpg",
+    "fotos/DELANTAL Y PICO PIEDRA-1.jpg",
+    "fotos/DELANTAL PIEDRA MERCERIZADO-1.jpg"
+  ]
+}
