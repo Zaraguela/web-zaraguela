@@ -1,0 +1,21 @@
+{
+  "nombre": "TOSTADO",
+  "categoria": "Delantales",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 50,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Lino en un tostado, cálido como la tierra de la huerta al atardecer, con sus pliegues en la cintura, nervios en franjas y esquinas redondeadas. Lo rematamos de dos maneras: con puntilla de bolillo en tono camel, que lo envuelve todo del mismo color, o con una puntilla bicolor en blanco y camel que lo ilumina. Y si te gusta, con su pico a juego.",
+  "caracteristicas": [
+    "Tejido 100 % lino en color tostado",
+    "Nervios en franjas y entredoses",
+    "Puntilla a elegir: bolillo en tono camel o bicolor blanco y camel",
+    "Pico a juego disponible"
+  ],
+  "fotos": [
+    "fotos/DELANTAL CAMEL ESTILO.jpg",
+    "fotos/DELANTAL CAMEL LINO.jpg",
+    "fotos/DELANTAL Y PICO CAMEL.jpg"
+  ]
+}
