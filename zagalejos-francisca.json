@@ -1,0 +1,27 @@
+{
+  "nombre": "FRANCISCA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 39,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "FRANCISCA tiene el aire de las huertanas de antes: falda lisa en marrón tostado, un volante de florecitas menudas y, debajo, un volante verde botella que asoma al andar. Los remates de piculina en rosa, crudo y burdeos lo unen todo, y el pico de rayas rosa y oro con su delantal mostaza terminan de darle ese tono cálido de tarde de otoño.",
+  "caracteristicas": [
+    "Falda lisa en marrón tostado",
+    "Primer volante de florecitas menudas en rosa, gris y verde, con puntilla de bolillo camel y piculina burdeos",
+    "Segundo volante liso verde botella, rematado con piculinas en rosa, crudo y marrón",
+    "Pico de rayas rosa y oro con puntilla de bolillo camel",
+    "Delantal mostaza con nervios, vainicas, entredoses y puntilla de bolillo camel"
+  ],
+  "fotos": [
+    "fotos/francisca-01.jpg",
+    "fotos/francisca-02.jpg",
+    "fotos/francisca-03.jpg",
+    "fotos/francisca-04.jpg",
+    "fotos/francisca-05.jpg",
+    "fotos/francisca-06.jpg",
+    "fotos/francisca-07.jpg",
+    "fotos/francisca-08.jpg"
+  ]
+}
