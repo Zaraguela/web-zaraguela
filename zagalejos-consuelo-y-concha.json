@@ -1,0 +1,29 @@
+{
+  "nombre": "CONSUELO Y CONCHA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 41,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Dos amigas y las mismas flores. CONSUELO y CONCHA comparten la falda de flores en melocotón y lila sobre fondo crudo, pero cada una la remata a su manera: CONSUELO con volante verde botella y rayas en crema, CONCHA con volante verde salvia y vichy canela. Dos verdes de huerta para dos caracteres distintos.",
+  "caracteristicas": [
+    "Tejido común: flores en melocotón y lila sobre fondo crudo",
+    "CONSUELO: volante liso verde botella con piculina crudo y puntilla camel, y último volante de rayas en crema",
+    "CONCHA: volante liso verde salvia rematado con cinta de flores y puntilla, y último volante de vichy canela",
+    "Pico y delantal a juego: verde oliva o lino natural, con nervios, vainicas, entredoses y puntilla",
+    "Faltriquera en verde botella o verde salvia, con cinta de flores y puntilla"
+  ],
+  "fotos": [
+    "fotos/consuelo-y-concha-01.jpg",
+    "fotos/consuelo-y-concha-02.jpg",
+    "fotos/consuelo-y-concha-03.jpg",
+    "fotos/consuelo-y-concha-04.jpg",
+    "fotos/consuelo-y-concha-05.jpg",
+    "fotos/consuelo-y-concha-06.jpg",
+    "fotos/consuelo-y-concha-07.jpg",
+    "fotos/consuelo-y-concha-08.jpg",
+    "fotos/consuelo-y-concha-09.jpg",
+    "fotos/consuelo-y-concha-10.jpg"
+  ]
+}

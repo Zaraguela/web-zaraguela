@@ -57,7 +57,7 @@ def leer_productos():
 def tarjeta(p):
     estado = p['estado']
     return (f'<a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500" href="{p["archivo"]}">'
-            f'<div class="aspect-[4/5] overflow-hidden relative"><img alt="{e(p["nombre"])}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="{e(p["fotos"][0])}">'
+            f'<div class="aspect-[4/5] overflow-hidden relative"><img alt="{e(p["nombre"])}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" style="object-position:50% 10%" src="{e(p["fotos"][0])}">'
             f'<div class="absolute top-4 left-4"><span class="px-3 py-1 rounded-full text-xs uppercase tracking-wider font-medium {ESTADO_TARJETA.get(estado, ESTADO_TARJETA["Disponible"])}">{e(estado)}</span></div></div>'
             f'<div class="p-6"><span class="text-xs uppercase tracking-wider text-brand-gold font-medium">{e(p["categoria"])}</span>'
             f'<h3 class="text-lg font-bold text-brand-brown mt-1 group-hover:text-brand-wine transition-colors" style="font-family: Georgia, serif;">{e(p["nombre"])}</h3>'
@@ -67,7 +67,7 @@ def tarjeta(p):
 
 def tarjeta_destacada(p):
     return (f'<a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500" href="{p["archivo"]}">'
-            f'<div class="aspect-[4/5] overflow-hidden"><img alt="{e(p["nombre"])}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="{e(p["fotos"][0])}"></div>'
+            f'<div class="aspect-[4/5] overflow-hidden"><img alt="{e(p["nombre"])}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" style="object-position:50% 10%" src="{e(p["fotos"][0])}"></div>'
             f'<div class="p-6"><h3 class="text-lg font-bold text-brand-brown group-hover:text-brand-wine transition-colors" style="font-family: Georgia, serif;">{e(p["nombre"])}</h3>'
             f'<div class="flex items-center justify-between mt-2"><span class="text-brand-gold font-semibold">{e(p["precio"])}</span>'
             f'<span class="text-xs uppercase tracking-wider text-brand-brown/40">{e(p["estado"])}</span></div></div></a>')
