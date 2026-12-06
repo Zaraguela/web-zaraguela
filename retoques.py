@@ -96,8 +96,8 @@ def preparar_fotos():
 
 ZOOM = """<style>[data-gal=main],button.break-inside-avoid img{cursor:zoom-in}</style><script>(function(){
 document.addEventListener('click',function(e){var im=e.target.closest('[data-gal=main]');if(!im)return;
-var src=im.getAttribute('src'),o=null;document.querySelectorAll('img[data-original]').forEach(function(x){if(!o&&x.getAttribute('src')===src)o=x.getAttribute('data-original');});
-if(!o)o=im.getAttribute('data-original')||src;
+var cur=im.src,o=null;document.querySelectorAll('img[data-original]').forEach(function(x){if(o||x===im)return;var orig=x.getAttribute('data-original');if(x.src===cur||new URL(orig,location.href).href===cur)o=orig;});
+if(!o)o=cur;
 var ov=document.createElement('div');ov.style.cssText='position:fixed;inset:0;z-index:200;background:rgba(30,12,8,.96);overflow:auto;-webkit-overflow-scrolling:touch;text-align:center';
 ov.innerHTML='<button aria-label="Cerrar" style="position:fixed;top:14px;right:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(245,237,224,.25);color:#f5ede0;font-size:26px;cursor:pointer">×</button><p style="color:#f5ede0;font:14px sans-serif;margin:14px 60px">Cargando la foto en alta calidad… Toca la foto para ver el detalle</p><img alt="" style="max-width:100%;max-height:85vh;cursor:zoom-in;display:block;margin:0 auto">';
 var big=ov.querySelector('img'),p=ov.querySelector('p');big.alt=im.alt||'';big.onload=function(){p.textContent='Toca la foto para ver el detalle';};big.src=o;
