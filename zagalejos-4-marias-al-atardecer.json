@@ -1,0 +1,33 @@
+{
+  "nombre": "4 MARÍAS AL ATARDECER",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 36,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Las mismas telas, cuatro maneras de vestirlas. Rayas malva, flores en coral y rosa, florecitas lila, teja, chocolate y vichy en beige y burdeos: lo que en una María es falda, en otra es volante. Los colores de la huerta cuando cae el sol, cálidos y tostados. Elige tu María, o pídenos tu propia combinación.",
+  "caracteristicas": [
+    "Telas: rayas malva, flores coral, florecitas lila, liso teja, liso chocolate, vichy beige y vichy burdeos",
+    "Con pico crudo: falda de flores coral, volante teja y volante de vichy beige",
+    "Con pico mostaza: falda de rayas malva, volante de florecitas lila y volante de vichy burdeos",
+    "Con pico chocolate: falda de flores coral, volante de rayas malva y volante chocolate",
+    "Con pico chocolate y serpentinas: falda de rayas malva, volante de flores coral y volante chocolate"
+  ],
+  "fotos": [
+    "fotos/4-marias-al-atardecer-01.png",
+    "fotos/4-marias-al-atardecer-02.jpg",
+    "fotos/4-marias-al-atardecer-03.jpg",
+    "fotos/4-marias-al-atardecer-04.jpg",
+    "fotos/4-marias-al-atardecer-05.jpg",
+    "fotos/4-marias-al-atardecer-06.jpg",
+    "fotos/4-marias-al-atardecer-07.jpg",
+    "fotos/4-marias-al-atardecer-08.jpg",
+    "fotos/4-marias-al-atardecer-09.jpg",
+    "fotos/4-marias-al-atardecer-10.jpg",
+    "fotos/4-marias-al-atardecer-11.jpg",
+    "fotos/4-marias-al-atardecer-12.jpg",
+    "fotos/4-marias-al-atardecer-13.jpg",
+    "fotos/4-marias-al-atardecer-14.jpg"
+  ]
+}

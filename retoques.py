@@ -152,3 +152,9 @@ for f in glob.glob(os.path.join(RAIZ, 'public', '*.html')):
     if t != s:
         open(f, 'w', encoding='utf-8').write(t); n += 1
 print('Retoques aplicados en', n, 'páginas')
+
+
+# ---- REDIRECCIONES: páginas que han cambiado de nombre siguen funcionando ----
+with open(os.path.join('public', '_redirects'), 'w') as _f:
+    _f.write('/zagalejos-4-marias.html /zagalejos-4-marias-al-alba.html 301\n')
+    _f.write('/zagalejos-4-marias /zagalejos-4-marias-al-alba 301\n')
