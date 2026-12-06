@@ -1,0 +1,27 @@
+{
+  "nombre": "MARTA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 43,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "MARTA es dulce y empolvada: una falda de florecitas en rosa y gris sobre fondo rosa con finas rayas blancas, y dos volantes en piqué de algodón, uno en salmón y otro en teja, que caen en capas. La puntilla ancha de bolillo en crudo le da todo el protagonismo al volante, y el pico chocolate pone el contrapunto cálido que asienta el conjunto.",
+  "caracteristicas": [
+    "Falda de florecitas en rosa y gris sobre fondo rosa con rayas blancas",
+    "Primer volante en piqué de algodón en salmón, con piculina crudo y puntilla ancha de bolillo",
+    "Segundo volante en piqué de algodón en teja, con cinta jacquard y puntilla",
+    "Pico chocolate con entredós y puntilla de bolillo en crudo, con cordoncillo rosa",
+    "Delantal rosa palo con nervios, vainicas, entredoses y puntilla de bolillo, con cordoncillo rosa",
+    "Faltriquera en piqué de algodón salmón con cinta de flores y puntilla"
+  ],
+  "fotos": [
+    "fotos/marta-01.jpg",
+    "fotos/marta-02.jpg",
+    "fotos/marta-03.jpg",
+    "fotos/marta-04.jpg",
+    "fotos/marta-05.jpg",
+    "fotos/marta-06.jpg",
+    "fotos/marta-07.jpg"
+  ]
+}
