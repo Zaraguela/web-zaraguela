@@ -1,0 +1,21 @@
+{
+  "nombre": "OCRE",
+  "categoria": "Delantales",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 60,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Un ocre cálido, del color del trigo seco y de las tardes de otoño en la huerta. Lleva sus pliegues en la cintura, franjas de nervios y vainicas alternadas con entredoses de bolillo, y una puntilla ancha en tono camel que lo rodea entero hasta las esquinas redondeadas. Combina de maravilla con estampados de flores y tonos tierra, burdeos y verde botella.",
+  "caracteristicas": [
+    "Tejido en color ocre",
+    "Pliegues en la cintura y esquinas redondeadas",
+    "Nervios, vainicas y entredoses de bolillo",
+    "Puntilla de bolillo en tono camel"
+  ],
+  "fotos": [
+    "fotos/francisca-01.jpg",
+    "fotos/francisca-08.jpg",
+    "fotos/francisca-07.jpg"
+  ]
+}
