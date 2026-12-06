@@ -1,0 +1,29 @@
+{
+  "nombre": "CONCEPCIÓN",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 42,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "CONCEPCIÓN es mañana de tendedero y patio encalado: una falda de florecitas menudas sobre fondo crema, un volante de cuadritos en coral que se mueve con cada paso y, debajo, un volante liso en oliva tostado que asienta todo el conjunto. El pico coral con su puntilla de bolillo y el delantal verde oliva le dan ese aire alegre y luminoso de la huerta en primavera.",
+  "caracteristicas": [
+    "Falda de florecitas menudas en rosa, mostaza y verde sobre fondo crema",
+    "Primer volante de cuadritos en coral, con piculina verde oliva y puntilla en crudo",
+    "Segundo volante liso en oliva tostado, rematado con cinta de flores y puntilla",
+    "Pico coral jaspeado con entredós y puntilla ancha de bolillo en crudo",
+    "Delantal verde oliva con nervios, vainicas, entredoses y puntilla de bolillo camel",
+    "Faltriquera a juego en la tela de flores, con piculina"
+  ],
+  "fotos": [
+    "fotos/concepcion-01.jpg",
+    "fotos/concepcion-02.jpg",
+    "fotos/concepcion-03.jpg",
+    "fotos/concepcion-04.jpg",
+    "fotos/concepcion-05.jpg",
+    "fotos/concepcion-06.jpg",
+    "fotos/concepcion-07.jpg",
+    "fotos/concepcion-08.jpg",
+    "fotos/concepcion-09.jpg"
+  ]
+}
