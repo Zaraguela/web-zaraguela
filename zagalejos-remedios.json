@@ -1,0 +1,30 @@
+{
+  "nombre": "REMEDIOS",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 40,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "REMEDIOS huele a taller de abuela: a máquina Singer, a plancha de hierro y a tardes de costura. Su falda de flores en tonos empolvados se abre en un volante de vichy verde salvia y termina en un volante teja que le da calor a todo el conjunto. Con delantal rosa palo es dulce; con delantal verde oliva, más campestre.",
+  "caracteristicas": [
+    "Falda de flores en rosa empolvado y gris azulado",
+    "Primer volante de vichy verde salvia, rematado con puntilla en crudo y cinta teja",
+    "Segundo volante en liso teja, con franja de vichy y puntilla de bolillo",
+    "Pico verde salvia con topitos cobrizos y puntilla de bolillo camel",
+    "Delantal a elegir: lino rosa palo o verde oliva, con alforzas y entredoses"
+  ],
+  "fotos": [
+    "fotos/remedios-01.jpg",
+    "fotos/remedios-04.jpg",
+    "fotos/remedios-02.jpg",
+    "fotos/remedios-03.jpg",
+    "fotos/remedios-05.jpg",
+    "fotos/remedios-06.jpg",
+    "fotos/remedios-07.jpg",
+    "fotos/remedios-08.jpg",
+    "fotos/remedios-09.jpg",
+    "fotos/remedios-10.jpg",
+    "fotos/remedios-11.jpg"
+  ]
+}
