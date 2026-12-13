@@ -1,0 +1,24 @@
+{
+  "nombre": "MARIANA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 44,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "MARIANA es un zagalejo con todo el carácter de la huerta: una falda de rosas rojas y rosas sobre fondo crudo, un volante burdeos que le da fuerza y, debajo, un volante de rayas en verde oliva que asoma al andar. El pico burdeos y el delantal verde repiten los dos colores del conjunto.",
+  "caracteristicas": [
+    "Falda de rosas rojas y rosas sobre fondo crudo",
+    "Primer volante liso burdeos, con piculina verde, cinta jacquard y puntilla burdeos",
+    "Segundo volante de rayas en verde oliva, con cinta y puntilla en crudo",
+    "Pico burdeos con entredós y puntilla de bolillo burdeos",
+    "Delantal verde con nervios, vainicas, entredoses y puntilla de bolillo verde"
+  ],
+  "fotos": [
+    "fotos/mariana-01.jpg",
+    "fotos/mariana-02.jpg",
+    "fotos/mariana-03.jpg",
+    "fotos/mariana-04.jpg",
+    "fotos/mariana-05.jpg"
+  ]
+}
