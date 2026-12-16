@@ -20,7 +20,7 @@ ESTADO_TARJETA = {'Disponible': 'bg-brand-olive/90 text-white', 'Bajo pedido': '
 ESTADO_FICHA = {'Disponible': 'bg-brand-olive/10 text-brand-olive', 'Bajo pedido': 'bg-brand-gold/10 text-brand-gold', 'Agotado': 'bg-brand-wine/10 text-brand-wine'}
 CARACT_ZAG = ['Confeccionado en nuestro taller en el corazón de la Huerta Murciana', 'Personalizable: elige telas, colores y detalles de acabado a tu gusto',
               'Zagalejo único — no encontrarás otro igual', 'Ideal para el Bando de la Huerta y eventos tradicionales']
-CARACT = ['Confeccionado 100% a mano en nuestro taller de Murcia', 'Personalizable: elige telas, colores y detalles de acabado',
+CARACT = ['Confeccionado en nuestro taller de Murcia', 'Personalizable: elige telas, colores y detalles de acabado',
           'Pieza única — no encontrarás otra igual', 'Ideal para el Bando de la Huerta y eventos tradicionales']
 
 ARROW_L = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-left w-5 h-5" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>'
