@@ -75,6 +75,9 @@ def tarjeta_destacada(p):
             f'<div class="flex items-center justify-between mt-2"><span class="text-brand-gold font-semibold">{e(p["precio"])}</span>'
             f'<span class="text-xs uppercase tracking-wider text-brand-brown/40">{e(p["estado"])}</span></div></div></a>')
 
+PLAY = ('<span class="absolute inset-0 flex items-center justify-center"><span class="w-10 h-10 rounded-full bg-black/50 flex items-center justify-center">'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7z"/></svg></span></span>')
+
 def video_html(p):
     # vídeo opcional de la ficha: en bucle, sin sonido, debajo de las fotos (Araceli, 19 dic 2026)
     v = p.get('video')
@@ -85,7 +88,11 @@ def video_html(p):
             f'autoplay muted loop playsinline preload="metadata" aria-label="Vídeo del zagalejo {e(p["nombre"])}"></video></div>')
 
 def ficha(p):
-    gal = p['fotos']; n = len(gal); name = e(p['nombre'])
+    gal = list(p['fotos']); name = e(p['nombre'])
+    vid = foto(p['video']) if p.get('video') else None
+    vposter = foto(p.get('video_portada')) if p.get('video_portada') else gal[0]
+    if vid: gal.append(vposter)
+    n = len(gal)
     alts = [name if i == 0 else f'{name} - foto {i+1}' for i in range(n)]
     nav = thumbs = ''
     if n > 1:
@@ -93,14 +100,16 @@ def ficha(p):
                f'<button class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/80 backdrop-blur-sm flex items-center justify-center text-brand-brown hover:bg-white transition-all opacity-0 group-hover:opacity-100 shadow-md" aria-label="Foto siguiente" data-gal="next">{ARROW_R}</button>'
                f'<div class="absolute bottom-3 right-3 px-3 py-1 rounded-full bg-black/40 backdrop-blur-sm text-white text-xs font-medium" data-gal="count">1 / {n}</div>')
         thumbs = '<div class="grid grid-cols-4 sm:grid-cols-5 gap-2">' + ''.join(
-            f'<button class="aspect-[3/4] rounded-xl overflow-hidden transition-all {"ring-2 ring-brand-wine ring-offset-2 ring-offset-brand-cream shadow-md" if i == 0 else "opacity-60 hover:opacity-100"}" data-gal-thumb="{i}"><img alt="{alts[i]}" class="w-full h-full object-cover" src="{e(g)}"></button>'
+            (f'<button class="aspect-[3/4] rounded-xl overflow-hidden transition-all relative {"ring-2 ring-brand-wine ring-offset-2 ring-offset-brand-cream shadow-md" if i == 0 else "opacity-60 hover:opacity-100"}" data-gal-thumb="{i}" data-video="{e(vid)}" aria-label="Ver vídeo"><img alt="{name} - vídeo" class="w-full h-full object-cover" src="{e(g)}">{PLAY}</button>'
+             if vid and i == n - 1 else
+             f'<button class="aspect-[3/4] rounded-xl overflow-hidden transition-all {"ring-2 ring-brand-wine ring-offset-2 ring-offset-brand-cream shadow-md" if i == 0 else "opacity-60 hover:opacity-100"}" data-gal-thumb="{i}"><img alt="{alts[i]}" class="w-full h-full object-cover" src="{e(g)}"></button>')
             for i, g in enumerate(gal)) + '</div>'
     caract = [c for c in (p.get('caracteristicas') or []) if c and c.strip()] or (CARACT_ZAG if p['categoria'] == 'Zagalejos' else CARACT)
     return (
         f'<div class="pt-28 pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">'
         f'<a class="inline-flex items-center gap-2 text-brand-brown/60 hover:text-brand-wine transition-colors mb-8 text-sm" href="{p["pagina_cat"]}">{BACK}Volver a {e(p["categoria"])}</a>'
         f'<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12"><div class="space-y-4" data-gallery=\'{e(json.dumps(gal))}\'>'
-        f'<div class="relative bg-white rounded-2xl overflow-hidden shadow-sm group"><img alt="{alts[0]}" class="w-full h-auto object-contain transition-opacity duration-300" data-gal="main" src="{e(gal[0])}">{nav}</div>{thumbs}{video_html(p)}</div>'
+        f'<div class="relative bg-white rounded-2xl overflow-hidden shadow-sm group"><img alt="{alts[0]}" class="w-full h-auto object-contain transition-opacity duration-300" data-gal="main" src="{e(gal[0])}">{(f'<video class="w-full block bg-black object-contain" data-gal="video" controls playsinline preload="none" poster="{e(vposter)}" hidden></video>' if vid else '')}{nav}</div>{thumbs}</div>'
         f'<div class="lg:pt-4"><span class="text-xs uppercase tracking-widest text-brand-gold font-semibold">{p["grupo"]} · {e(p["categoria"])}</span>'
         f'<h1 class="text-3xl sm:text-4xl font-bold text-brand-brown mt-2 mb-4" style="font-family: Georgia, serif;">{name}</h1>'
         f'<div class="flex items-center gap-4 mb-6"><span class="text-3xl font-bold text-brand-wine">{e(p["precio"])}</span>'

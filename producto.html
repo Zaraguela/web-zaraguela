@@ -9,7 +9,7 @@
       var list=JSON.parse(g.getAttribute('data-gallery')), i=0, main=g.querySelector('[data-gal=main]'),
           cnt=g.querySelector('[data-gal=count]'), th=g.querySelectorAll('[data-gal-thumb]');
       var on='ring-2 ring-brand-wine ring-offset-2 ring-offset-brand-cream shadow-md'.split(' '), off=['opacity-60','hover:opacity-100'];
-      function show(n){ i=(n+list.length)%list.length; main.src=th.length?th[i].querySelector('img').src:main.src;
+      var vid=g.querySelector('[data-gal=video]');function show(n){ i=(n+list.length)%list.length; var tv=th.length?th[i].getAttribute('data-video'):null; if(vid){ if(tv){ if(vid.getAttribute('src')!==tv) vid.setAttribute('src',tv); if(!main.hidden&&main.offsetHeight) vid.style.height=main.offsetHeight+'px'; vid.hidden=false; main.hidden=true; } else { vid.pause(); vid.hidden=true; main.hidden=false; } } if(!tv) main.src=th.length?th[i].querySelector('img').src:main.src;
         if(cnt) cnt.textContent=(i+1)+' / '+list.length;
         th.forEach(function(t,k){ on.forEach(function(c){t.classList.toggle(c,k===i);}); off.forEach(function(c){t.classList.toggle(c,k!==i);}); }); }
       var p=g.querySelector('[data-gal=prev]'), n=g.querySelector('[data-gal=next]');
