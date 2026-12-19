@@ -158,3 +158,5 @@ print('Retoques aplicados en', n, 'páginas')
 with open(os.path.join('public', '_redirects'), 'w') as _f:
     _f.write('/zagalejos-4-marias.html /zagalejos-4-marias-al-alba.html 301\n')
     _f.write('/zagalejos-4-marias /zagalejos-4-marias-al-alba 301\n')
+    _f.write('/zagalejos-juana.html /zagalejos-juana-y-juanita.html 301\n')
+    _f.write('/zagalejos-juana /zagalejos-juana-y-juanita 301\n')

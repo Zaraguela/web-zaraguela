@@ -1,0 +1,25 @@
+{
+  "nombre": "JUANA Y JUANITA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 10,
+  "destacado": true,
+  "oculto": false,
+  "descripcion": "Un mismo modelo, dos maneras de llevarlo. JUANA juega con estampados y colores tierra que aportan luz y un movimiento espectacular; JUANITA, su versión hermana, combina la falda de flores en rosa con un volante verde oliva y otro de vichy. La tradición nunca pasa de moda, y ellas son la prueba.",
+  "caracteristicas": [
+    "JUANA: falda en estampado floral en tonos rosa empolvado, primer volante de rayas tostadas y segundo volante en color tierra liso",
+    "JUANITA: falda de flores blancas sobre fondo rosa, primer volante verde oliva y segundo volante de vichy beige",
+    "Puntillas, entredoses y piculinas al tono en cada volante",
+    "Incluye faltriquera a juego, con los mismos tejidos y puntillas"
+  ],
+  "fotos": [
+    "fotos/img_1844_1-1776712900438.jpg",
+    "fotos/img_1858-1776712543611.jpg",
+    "fotos/img_1851.jpg",
+    "fotos/img_1887-1776712431713.jpg",
+    "fotos/juanita-01.jpg",
+    "fotos/juanita-02.jpg",
+    "fotos/juanita-03.jpg"
+  ]
+}
