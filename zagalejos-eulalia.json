@@ -1,0 +1,26 @@
+{
+  "nombre": "EULALIA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 54,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "EULALIA junta el azul de las flores con el verde de la hoja, en tonos suaves y empolvados. Un zagalejo fresco y alegre, de los que piden vuelta.",
+  "caracteristicas": [
+    "Falda de estampado floral en azul grisáceo sobre fondo blanco",
+    "Primer volante liso verde salvia, con cinta de la tela de flores y puntilla en crudo",
+    "Segundo volante de vichy verde",
+    "Pico verde oliva con entredós y puntilla de bolillo en tono camel",
+    "Delantal crudo con nervios, vainicas, entredoses y puntilla en tono camel"
+  ],
+  "fotos": [
+    "fotos/eulalia-01.jpg",
+    "fotos/eulalia-02.jpg",
+    "fotos/eulalia-03.jpg",
+    "fotos/eulalia-04.jpg",
+    "fotos/eulalia-05.jpg"
+  ],
+  "video": "fotos/eulalia-video.mp4",
+  "video_portada": "fotos/eulalia-video-poster.jpg"
+}

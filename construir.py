@@ -75,6 +75,15 @@ def tarjeta_destacada(p):
             f'<div class="flex items-center justify-between mt-2"><span class="text-brand-gold font-semibold">{e(p["precio"])}</span>'
             f'<span class="text-xs uppercase tracking-wider text-brand-brown/40">{e(p["estado"])}</span></div></div></a>')
 
+def video_html(p):
+    # vídeo opcional de la ficha: en bucle, sin sonido, debajo de las fotos (Araceli, 19 dic 2026)
+    v = p.get('video')
+    if not v: return ''
+    poster = p.get('video_portada')
+    pa = f' poster="{e(foto(poster))}"' if poster else ''
+    return (f'<div class="bg-white rounded-2xl overflow-hidden shadow-sm w-full sm:w-3/5 mx-auto"><video class="w-full h-auto block" src="{e(foto(v))}"{pa} '
+            f'autoplay muted loop playsinline preload="metadata" aria-label="Vídeo del zagalejo {e(p["nombre"])}"></video></div>')
+
 def ficha(p):
     gal = p['fotos']; n = len(gal); name = e(p['nombre'])
     alts = [name if i == 0 else f'{name} - foto {i+1}' for i in range(n)]
@@ -91,7 +100,7 @@ def ficha(p):
         f'<div class="pt-28 pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">'
         f'<a class="inline-flex items-center gap-2 text-brand-brown/60 hover:text-brand-wine transition-colors mb-8 text-sm" href="{p["pagina_cat"]}">{BACK}Volver a {e(p["categoria"])}</a>'
         f'<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12"><div class="space-y-4" data-gallery=\'{e(json.dumps(gal))}\'>'
-        f'<div class="relative bg-white rounded-2xl overflow-hidden shadow-sm group"><img alt="{alts[0]}" class="w-full h-auto object-contain transition-opacity duration-300" data-gal="main" src="{e(gal[0])}">{nav}</div>{thumbs}</div>'
+        f'<div class="relative bg-white rounded-2xl overflow-hidden shadow-sm group"><img alt="{alts[0]}" class="w-full h-auto object-contain transition-opacity duration-300" data-gal="main" src="{e(gal[0])}">{nav}</div>{thumbs}{video_html(p)}</div>'
         f'<div class="lg:pt-4"><span class="text-xs uppercase tracking-widest text-brand-gold font-semibold">{p["grupo"]} · {e(p["categoria"])}</span>'
         f'<h1 class="text-3xl sm:text-4xl font-bold text-brand-brown mt-2 mb-4" style="font-family: Georgia, serif;">{name}</h1>'
         f'<div class="flex items-center gap-4 mb-6"><span class="text-3xl font-bold text-brand-wine">{e(p["precio"])}</span>'
@@ -125,7 +134,7 @@ def main():
     for d in (RAIZ, os.path.join(RAIZ, 'fotos')):
         if not os.path.isdir(d): continue
         for f in os.listdir(d):
-            if f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp', '.gif', '.heic', '.avif')):
+            if f.lower().endswith(('.jpg', '.jpeg', '.png', '.webp', '.gif', '.heic', '.avif', '.mp4')):
                 shutil.copyfile(os.path.join(d, f), os.path.join(SALIDA, 'fotos', f))
     shutil.copyfile(os.path.join(RAIZ, 'estilos.css'), os.path.join(SALIDA, 'estilos.css'))
     if buscar_sello():
