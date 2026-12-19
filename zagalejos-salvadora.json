@@ -1,0 +1,28 @@
+{
+  "nombre": "SALVADORA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 50,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "SALVADORA viste de gris y negro, sobria como la ropa de diario de la huerta murciana en invierno. El vichy y las puntillas en tono camel le dan la luz justa.",
+  "caracteristicas": [
+    "Falda de espiguilla gris",
+    "Primer volante de vichy negro y crudo, con piculina negra y puntilla en tono camel",
+    "Segundo volante de espiguilla gris rematado con galón negro",
+    "Pico negro con entredós y puntilla de bolillo en tono camel",
+    "Delantal negro con nervios, entredoses y puntilla en tono camel",
+    "Faltriquera de espiguilla con puntilla camel y piculina negra"
+  ],
+  "fotos": [
+    "fotos/salvadora-01.jpg",
+    "fotos/salvadora-02.jpg",
+    "fotos/salvadora-03.jpg",
+    "fotos/salvadora-04.jpg",
+    "fotos/salvadora-05.jpg",
+    "fotos/salvadora-06.jpg",
+    "fotos/salvadora-07.jpg",
+    "fotos/salvadora-08.jpg"
+  ]
+}

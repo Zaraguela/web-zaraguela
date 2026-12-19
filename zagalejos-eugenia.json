@@ -1,0 +1,25 @@
+{
+  "nombre": "EUGENIA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 49,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "EUGENIA viste los tonos naturales del lino: crudo, arena y gris perla, con un estampado que parece bordado en blanco. Un zagalejo sereno y luminoso, de una elegancia sencilla.",
+  "caracteristicas": [
+    "Falda de estampado floral en blanco sobre fondo gris perla",
+    "Primer volante de rayas en crudo y beige, rematado con entredós blanco",
+    "Segundo volante de lino natural con puntilla de bolillo en crudo",
+    "Pañoleta de lino natural con entredoses blancos",
+    "Delantal de lino natural con nervios, vainicas y entredoses blancos",
+    "Faltriquera de la tela de la falda"
+  ],
+  "fotos": [
+    "fotos/eugenia-01.jpg",
+    "fotos/eugenia-02.jpg",
+    "fotos/eugenia-03.jpg",
+    "fotos/eugenia-04.jpg",
+    "fotos/eugenia-05.jpg"
+  ]
+}
