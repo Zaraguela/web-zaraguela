@@ -1,0 +1,29 @@
+{
+  "nombre": "4 MARÍAS AL ANOCHECER",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 37,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Cae la tarde en la huerta murciana y las cuatro Marías se visten de burdeos. Una misma base, cuatro maneras de rematarla: cada una elige sus volantes, sus puntillas y su pañuelo. El color más hondo del día, para lucir con elegancia.",
+  "caracteristicas": [
+    "Base común: falda lisa en burdeos",
+    "Con volantes azules: florecitas azules y rosas, y rayas azul cielo, con piculina burdeos",
+    "Con volantes rojos: florecitas rojas sobre blanco y vichy rojo, con puntilla ancha de bolillo en crudo",
+    "Con volantes turquesa: flores rosas sobre azul claro y vichy turquesa, rematados con puntilla burdeos",
+    "Con volantes verdes: rosas sobre crudo y rayas verde oliva, con todos los remates de los volantes en terciopelo",
+    "Delantales crudos con nervios, vainicas, entredoses y puntilla"
+  ],
+  "fotos": [
+    "fotos/4-marias-al-anochecer-portada.jpg",
+    "fotos/4-marias-al-anochecer-02.jpg",
+    "fotos/4-marias-al-anochecer-03.jpg",
+    "fotos/4-marias-al-anochecer-04.jpg",
+    "fotos/4-marias-al-anochecer-05.jpg",
+    "fotos/4-marias-al-anochecer-06.jpg",
+    "fotos/4-marias-al-anochecer-07.jpg",
+    "fotos/4-marias-al-anochecer-09.jpg",
+    "fotos/4-marias-al-anochecer-08.jpg"
+  ]
+}
