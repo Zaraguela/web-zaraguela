@@ -51,7 +51,10 @@ def leer_productos():
         p['grupo'], p['pagina_cat'] = CATEGORIAS[p['categoria']]
         p['archivo'] = slug(p['categoria']) + '-' + slug(p['nombre']) + '.html'
         prods.append(p)
-    prods.sort(key=lambda p: (float(p.get('orden') or 999), p['nombre']))
+    # Primero los disponibles; al final los bajo pedido y los agotados (Araceli, 19 dic 2026)
+    _rango_estado = {'bajo pedido': 1, 'agotado': 2}
+    prods.sort(key=lambda p: (_rango_estado.get(str(p.get('estado', '')).strip().lower(), 0),
+                              float(p.get('orden') or 999), p['nombre']))
     return prods
 
 def tarjeta(p):
