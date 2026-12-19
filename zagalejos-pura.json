@@ -1,0 +1,27 @@
+{
+  "nombre": "PURA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 46,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "PURA, ESPERANZA y CARIDAD nacieron juntas en el taller: tres zagalejos hermanos, de flores en tonos hondos y pañuelos verde agua. PURA es la más serena de las tres, vestida toda de verdes. Pura, como el agua de la acequia.",
+  "caracteristicas": [
+    "Falda de flores blancas y azules sobre fondo verde oscuro",
+    "Primer volante de vichy verde salvia, con cinta de terciopelo verde y puntilla en crudo",
+    "Segundo volante liso verde botella, con puntilla ancha de bolillo en crudo",
+    "Pico verde agua con entredós y puntilla ancha de bolillo en crudo",
+    "Delantal crudo con nervios, vainicas, entredoses, cinta de terciopelo verde y puntilla de bolillo",
+    "Faltriquera verde botella con cinta de terciopelo y puntilla"
+  ],
+  "fotos": [
+    "fotos/pura-01.jpg",
+    "fotos/pura-02.jpg",
+    "fotos/pura-03.jpg",
+    "fotos/pura-04.jpg",
+    "fotos/pura-07.jpg",
+    "fotos/pura-05.jpg",
+    "fotos/pura-06.jpg"
+  ]
+}

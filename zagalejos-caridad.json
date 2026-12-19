@@ -1,0 +1,29 @@
+{
+  "nombre": "CARIDAD",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 48,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "PURA, ESPERANZA y CARIDAD nacieron juntas en el taller: tres zagalejos hermanos, de flores en tonos hondos y pañuelos verde agua. CARIDAD es la más cálida de las tres, vestida de granate y crudo. Caridad, como el fruto que se comparte.",
+  "caracteristicas": [
+    "Falda de flores blancas y granate sobre fondo burdeos",
+    "Primer volante de rayas finas en crudo, con cinta de terciopelo burdeos y puntilla en tono camel",
+    "Segundo volante liso burdeos, con cinta de terciopelo verde y puntilla en tono camel",
+    "Pico verde salvia con motitas doradas, entredós y puntilla de bolillo en tono camel",
+    "Delantal de lino natural con nervios, vainicas, entredoses, cinta de terciopelo verde y puntilla camel",
+    "Faltriquera de la tela de flores con cinta de terciopelo burdeos y puntilla"
+  ],
+  "fotos": [
+    "fotos/caridad-01.jpg",
+    "fotos/caridad-02.jpg",
+    "fotos/caridad-03.jpg",
+    "fotos/caridad-04.jpg",
+    "fotos/caridad-05.jpg",
+    "fotos/caridad-06.jpg",
+    "fotos/pura-07.jpg",
+    "fotos/pura-05.jpg",
+    "fotos/pura-06.jpg"
+  ]
+}

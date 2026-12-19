@@ -1,0 +1,29 @@
+{
+  "nombre": "ESPERANZA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 47,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "PURA, ESPERANZA y CARIDAD nacieron juntas en el taller: tres zagalejos hermanos, de flores en tonos hondos y pañuelos verde agua. ESPERANZA es la de los azules profundos sobre el marrón de la tierra. Esperanza, como la huerta que vuelve a brotar.",
+  "caracteristicas": [
+    "Falda de flores blancas y azules sobre fondo marrón chocolate",
+    "Primer volante liso azul petróleo, con piculina en crudo, entredós de la tela de flores y puntilla en crudo",
+    "Segundo volante de rayas finas en crudo y marrón, rematado con piculina y puntilla en tono camel",
+    "Pico verde agua con entredós y puntilla ancha de bolillo en crudo",
+    "Delantal crudo con nervios, vainicas, entredoses y puntilla",
+    "Faltriquera de la tela de flores con piculina en camel y marrón"
+  ],
+  "fotos": [
+    "fotos/esperanza-01.jpg",
+    "fotos/esperanza-02.jpg",
+    "fotos/esperanza-03.jpg",
+    "fotos/esperanza-04.jpg",
+    "fotos/esperanza-05.jpg",
+    "fotos/esperanza-06.jpg",
+    "fotos/esperanza-07.jpg",
+    "fotos/pura-05.jpg",
+    "fotos/pura-06.jpg"
+  ]
+}
