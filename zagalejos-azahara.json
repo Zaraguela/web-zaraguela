@@ -1,0 +1,30 @@
+{
+  "nombre": "AZAHARA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 45,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "AZAHARA reúne en un solo zagalejo los colores de los patios de la huerta murciana: el amarillo del limón, el verde de la hoja y el blanco del lino. Un conjunto fresco y luminoso, hecho para lucir al sol.",
+  "caracteristicas": [
+    "Falda de limones y flores en amarillo y verde sobre fondo blanco",
+    "Primer volante liso verde botella, con piculinas en mostaza y crudo, cinta y puntilla de bolillo mostaza",
+    "Segundo volante de vichy verde salvia, con cinta verde y puntilla en crudo",
+    "Pañoleta en tono mostaza, redondeada por detrás, con entredós y puntilla ancha de bolillo en crudo",
+    "Delantal crudo con nervios, vainicas, entredoses, cinta de terciopelo verde y puntilla de bolillo",
+    "Faltriquera a juego en la tela de limones, con cinta de terciopelo verde y puntilla"
+  ],
+  "fotos": [
+    "fotos/azahara-01.jpg",
+    "fotos/azahara-02.jpg",
+    "fotos/azahara-03.jpg",
+    "fotos/azahara-04.jpg",
+    "fotos/azahara-05.jpg",
+    "fotos/azahara-06.jpg",
+    "fotos/azahara-07.jpg",
+    "fotos/azahara-08.jpg",
+    "fotos/azahara-09.jpg",
+    "fotos/azahara-10.jpg"
+  ]
+}
