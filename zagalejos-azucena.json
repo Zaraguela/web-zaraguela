@@ -1,0 +1,24 @@
+{
+  "nombre": "AZUCENA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 60.5,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "AZUCENA tiene la calma de una mañana de otoño en la huerta murciana, con el sol dorado entre las hojas. Serena y luminosa.",
+  "caracteristicas": [
+    "Falda lisa en azul grisáceo",
+    "Primer volante de florecitas azules, con piculina mostaza y puntilla",
+    "Segundo volante liso en arena, rematado con puntilla",
+    "Pico verde agua con entredós y puntilla en mostaza",
+    "Delantal mostaza con entredoses y puntilla",
+    "Faltriquera azul con cinta y puntilla"
+  ],
+  "fotos": [
+    "fotos/azucena-portada-4.jpg",
+    "fotos/azucena-02.jpg",
+    "fotos/azucena-03.jpg",
+    "fotos/azucena-04.jpg"
+  ]
+}

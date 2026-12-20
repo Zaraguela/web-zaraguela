@@ -1,0 +1,25 @@
+{
+  "nombre": "FERMINA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 65.42,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "FERMINA tiene el color del barro cocido y de los tejados de la huerta murciana. Cálida y alegre, con un punto de fiesta.",
+  "caracteristicas": [
+    "Falda lisa en teja",
+    "Primer volante de vichy verde salvia, con piculina mostaza, cinta jacquard y puntilla en crudo",
+    "Segundo volante en teja con flores bordadas, rematado con puntilla verde",
+    "Pañoleta mostaza, redondeada por detrás, con entredós y puntilla ancha de bolillo en crudo",
+    "Delantal crudo con nervios, entredoses y puntilla",
+    "Faltriquera teja con piculinas en mostaza y verde"
+  ],
+  "fotos": [
+    "fotos/fermina-01.jpg",
+    "fotos/fermina-02.jpg",
+    "fotos/fermina-03.jpg",
+    "fotos/fermina-04.jpg",
+    "fotos/fermina-05.jpg"
+  ]
+}
