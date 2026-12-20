@@ -14,8 +14,9 @@
     "Piculina en crudo en el arranque de los volantes"
   ],
   "fotos": [
-    "fotos/enagua-2ve-01.jpg",
+    "fotos/enagua-2ve-portada.jpg",
     "fotos/enagua-2ve-02.jpg",
     "fotos/enagua-2ve-03.jpg"
-  ]
+  ],
+  "portada_posicion": "50% 60%"
 }
