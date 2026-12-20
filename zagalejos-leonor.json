@@ -1,0 +1,24 @@
+{
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "destacado": false,
+  "oculto": false,
+  "nombre": "LEONOR",
+  "orden": 65.44,
+  "descripcion": "LEONOR junta el azul del cielo y el amarillo del sol de la huerta murciana. Alegre y fresca.",
+  "caracteristicas": [
+    "Falda de vichy azul",
+    "Primer volante de florecitas azules y amarillas sobre fondo blanco, con piculina azul marino y galón amarillo",
+    "Segundo volante liso amarillo, rematado con franja de vichy azul y puntilla",
+    "Pico blanco con entredoses y puntilla",
+    "Delantal blanco con nervios, entredoses y puntilla",
+    "Faltriquera de vichy azul forrada en amarillo, con galón amarillo"
+  ],
+  "fotos": [
+    "fotos/leonor-01.jpg",
+    "fotos/leonor-02.jpg",
+    "fotos/leonor-03.jpg",
+    "fotos/leonor-04.jpg"
+  ]
+}

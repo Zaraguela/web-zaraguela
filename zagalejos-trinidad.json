@@ -1,0 +1,25 @@
+{
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "destacado": false,
+  "oculto": false,
+  "nombre": "TRINIDAD",
+  "orden": 65.43,
+  "descripcion": "TRINIDAD tiene los colores de las mantas de la huerta murciana sobre el mostaza del trigo. Cálida y con mucho carácter.",
+  "caracteristicas": [
+    "Falda lisa en mostaza, con franjas de rayas y puntilla",
+    "Primer volante de rayas en verde, malva, azul y mostaza, con puntilla mostaza",
+    "Segundo volante liso verde botella, rematado con franja de rayas y puntilla",
+    "Pico de lino natural con entredós y puntilla ancha de bolillo",
+    "Delantal de lino natural con nervios, entredoses y puntilla",
+    "Faltriquera mostaza con franjas de rayas"
+  ],
+  "fotos": [
+    "fotos/trinidad-01.jpg",
+    "fotos/trinidad-02.jpg",
+    "fotos/trinidad-03.jpg",
+    "fotos/trinidad-04.jpg",
+    "fotos/trinidad-05.jpg"
+  ]
+}
