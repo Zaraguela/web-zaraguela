@@ -1,0 +1,24 @@
+{
+  "nombre": "CANDELA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 65.4,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "CANDELA tiene los colores de una tarde de verano en la huerta murciana: el cielo claro arriba y la tierra caliente abajo. Un zagalejo alegre y cálido a la vez.",
+  "caracteristicas": [
+    "Falda de flores en teja y tostado sobre fondo azul cielo",
+    "Primer volante de vichy teja, con piculina en tono arena y puntilla en crudo",
+    "Segundo volante liso azul cielo, rematado con cenefa de flores y puntilla",
+    "Pico teja con motitas, entredós y puntilla ancha de bolillo en crudo",
+    "Delantal crudo con nervios, entredoses y puntilla"
+  ],
+  "fotos": [
+    "fotos/candela-01.jpg",
+    "fotos/candela-02.jpg",
+    "fotos/candela-03.jpg",
+    "fotos/candela-04.jpg",
+    "fotos/candela-05.jpg"
+  ]
+}
