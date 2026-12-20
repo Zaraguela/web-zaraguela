@@ -1,0 +1,25 @@
+{
+  "nombre": "PATRICIA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 65.5,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "PATRICIA junta el rosa empolvado con el marrón chocolate y el crudo: un zagalejo dulce y con carácter a la vez. Las florecillas menudas y las piculinas en tres colores le dan ese aire de patio de la huerta murciana en día de fiesta.",
+  "caracteristicas": [
+    "Falda lisa en rosa empolvado",
+    "Primer volante de florecillas menudas sobre fondo crudo, con cinta rosa pasada y puntilla en crudo",
+    "Segundo volante en marrón chocolate con piculinas en crudo, rosa y marrón",
+    "Pico marrón chocolate con entredós y puntilla en crudo, con cinta rosa pasada",
+    "Delantal crudo con nervios, vainicas, entredoses, piculina marrón y puntilla",
+    "Faltriquera rosa con entredós y puntilla"
+  ],
+  "fotos": [
+    "fotos/patricia-01.jpg",
+    "fotos/patricia-02.jpg",
+    "fotos/patricia-03.jpg",
+    "fotos/patricia-04.jpg",
+    "fotos/patricia-05.jpg"
+  ]
+}
