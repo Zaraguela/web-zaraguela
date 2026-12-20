@@ -1,0 +1,22 @@
+{
+  "nombre": "ÁNGELA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "150€",
+  "orden": 65,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "ÁNGELA viste el negro y las rayas de los trajes de antes, con esa elegancia que no necesita nada más. Las puntillas en tono camel ponen el toque de luz.",
+  "caracteristicas": [
+    "Falda de rayas en negro y beige",
+    "Volante de la misma tela de rayas, con cinta de terciopelo negro y puntilla negra",
+    "Pico negro con entredós y puntilla de bolillo en tono camel",
+    "Delantal negro con nervios, entredoses y puntilla en tono camel"
+  ],
+  "fotos": [
+    "fotos/angela-01.jpg",
+    "fotos/angela-02.jpg",
+    "fotos/angela-03.jpg",
+    "fotos/angela-04.jpg"
+  ]
+}
