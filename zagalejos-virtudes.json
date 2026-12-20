@@ -1,0 +1,24 @@
+{
+  "nombre": "VIRTUDES",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 60.5,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "VIRTUDES junta el tostado del trigo con el azul de las flores, y lo enmarca todo con puntilla ancha. Un zagalejo luminoso, con ese punto señorial de las güertanas de fiesta.",
+  "caracteristicas": [
+    "Falda lisa en tono camel",
+    "Primer volante de flores en azul y tostado sobre fondo blanco, con piculina mostaza y puntilla ancha",
+    "Segundo volante de cuadros en mostaza y gris, rematado con puntilla ancha",
+    "Pañoleta camel con entredós y puntilla ancha",
+    "Delantal blanco con puntilla",
+    "Faltriquera camel con puntilla ancha"
+  ],
+  "fotos": [
+    "fotos/virtudes-01.jpg",
+    "fotos/virtudes-02.jpg",
+    "fotos/virtudes-03.jpg",
+    "fotos/virtudes-04.jpg"
+  ]
+}
