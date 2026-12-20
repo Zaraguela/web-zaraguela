@@ -1,0 +1,21 @@
+{
+  "categoria": "Enaguas",
+  "estado": "Disponible",
+  "destacado": false,
+  "oculto": false,
+  "nombre": "DOS VOLANTES Y PUNTILLA ESTRECHA",
+  "precio": "100€",
+  "orden": 30,
+  "descripcion": "La más sencilla y la más de diario: dos volantes con puntilla estrecha, discreta y con mucha gracia.",
+  "caracteristicas": [
+    "Tejido en crudo, fruncido en la cintura",
+    "Dos volantes rematados con puntilla estrecha en crudo",
+    "Cinta burdeos pasada en el remate de cada volante",
+    "Piculina en crudo en el arranque de los volantes"
+  ],
+  "fotos": [
+    "fotos/enagua-2ve-01.jpg",
+    "fotos/enagua-2ve-02.jpg",
+    "fotos/enagua-2ve-03.jpg"
+  ]
+}

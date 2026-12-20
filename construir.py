@@ -13,6 +13,7 @@ CATEGORIAS = {  # categoría -> (grupo, página del listado)
     'Zagalejos': ('Güertanas', 'zagalejos.html'),
     'Picos': ('Güertanas', 'picos.html'),
     'Delantales': ('Güertanas', 'delantales.html'),
+    'Enaguas': ('Güertanas', 'enaguas.html'),
     'Chalecos': ('Güertanos', 'chalecos.html'),
     'Zaragüeles': ('Güertanos', 'zaragueles.html'),
 }

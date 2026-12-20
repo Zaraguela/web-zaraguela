@@ -1,0 +1,24 @@
+{
+  "categoria": "Enaguas",
+  "estado": "Disponible",
+  "destacado": false,
+  "oculto": false,
+  "nombre": "TRES VOLANTES Y PUNTILLA ANCHA",
+  "precio": "140€",
+  "orden": 10,
+  "descripcion": "La enagua de más vuelo: tres volantes cuajados de puntilla que asoman a cada paso. Para quien quiere que el zagalejo se abra como una flor.",
+  "caracteristicas": [
+    "Tejido en crudo, fruncido en la cintura",
+    "Tres volantes rematados con puntilla ancha de bolillo en crudo",
+    "Cinta burdeos pasada por el entredós de cada volante",
+    "Piculina en crudo en el arranque de los volantes"
+  ],
+  "fotos": [
+    "fotos/enagua-3v-01.jpg",
+    "fotos/enagua-3v-02.jpg",
+    "fotos/enagua-3v-03.jpg",
+    "fotos/enagua-3v-04.jpg",
+    "fotos/enagua-3v-05.jpg",
+    "fotos/enagua-3v-06.jpg"
+  ]
+}
