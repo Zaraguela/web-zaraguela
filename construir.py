@@ -14,6 +14,7 @@ CATEGORIAS = {  # categoría -> (grupo, página del listado)
     'Picos': ('Güertanas', 'picos.html'),
     'Delantales': ('Güertanas', 'delantales.html'),
     'Enaguas': ('Güertanas', 'enaguas.html'),
+    'Camisas': ('Güertanas', 'camisas.html'),
     'Chalecos': ('Güertanos', 'chalecos.html'),
     'Zaragüeles': ('Güertanos', 'zaragueles.html'),
 }

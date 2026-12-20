@@ -1,0 +1,22 @@
+{
+  "categoria": "Camisas",
+  "estado": "Disponible",
+  "precio": "60€",
+  "destacado": false,
+  "oculto": false,
+  "nombre": "CAMISA CON MANGA DE ENTREDOSES Y NERVIOS",
+  "orden": 20,
+  "descripcion": "El cuerpo, en la misma tela del zagalejo, y las mangas en blanco con entredoses y nervios. Un trabajo fino que se luce en cada movimiento.",
+  "caracteristicas": [
+    "Cuerpo en la tela del zagalejo o la que elijas",
+    "Mangas de farol en blanco con entredoses y nervios",
+    "Puntilla de bolillo y cinta pasada en el puño",
+    "Escote de pico rematado con piculina",
+    "Cerrada con botones por delante"
+  ],
+  "fotos": [
+    "fotos/camisa-color-manga-nervios.jpg",
+    "fotos/camisa-color-02.jpg",
+    "fotos/camisa-color-01.jpg"
+  ]
+}

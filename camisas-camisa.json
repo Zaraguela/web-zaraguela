@@ -1,0 +1,22 @@
+{
+  "nombre": "CAMISA",
+  "categoria": "Camisas",
+  "estado": "Disponible",
+  "precio": "50€",
+  "orden": 10,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "La camisa de la güertana, con su manga de farol y la puntilla asomando en el puño. La hacemos a tu gusto, en lienzo, en lino o en el tejido que mejor combine con tu zagalejo.",
+  "caracteristicas": [
+    "Tejido a elegir: lienzo, lino o el que mejor combine con el zagalejo",
+    "Manga de farol con puntilla de bolillo y cinta pasada en el puño",
+    "Escote de pico rematado con piculina",
+    "Cerrada con botones por delante"
+  ],
+  "fotos": [
+    "fotos/camisa-02.jpg",
+    "fotos/camisa-01.jpg",
+    "fotos/camisa-03.jpg",
+    "fotos/camisa-04.jpg"
+  ]
+}
