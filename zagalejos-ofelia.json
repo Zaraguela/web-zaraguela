@@ -1,0 +1,22 @@
+{
+  "nombre": "OFELIA",
+  "categoria": "Zagalejos",
+  "estado": "Disponible",
+  "precio": "180€",
+  "orden": 65.3,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "OFELIA tiene la dulzura del malva y la calma de una tarde en la huerta murciana. Delicada y elegante, sin necesidad de levantar la voz.",
+  "caracteristicas": [
+    "Falda de rayas finas en malva oscuro y blanco",
+    "Primer volante de cuadros en malva, rosa y crudo, con cinta rosa, franja de rayas y puntilla en crudo",
+    "Segundo volante de rayas, rematado con franja de cuadros y puntilla en crudo",
+    "Pañoleta de cuadros malva con entredós y puntilla ancha de bolillo en crudo",
+    "Delantal crudo con nervios, vainicas, entredoses y puntilla de bolillo"
+  ],
+  "fotos": [
+    "fotos/ofelia-01.jpg",
+    "fotos/ofelia-02.jpg",
+    "fotos/ofelia-03.jpg"
+  ]
+}
