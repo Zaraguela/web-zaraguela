@@ -1,0 +1,20 @@
+{
+  "nombre": "PAÑOLETA MALVA DE CUADROS",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "60€",
+  "orden": 103,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Cuadritos malva y puntilla blanca: una pañoleta alegre y delicada a la vez, que combina con los zagalejos de tonos suaves.\n\nAquí la ves con OFELIA.",
+  "caracteristicas": [
+    "Pañoleta, redondeada por la espalda",
+    "Tejido de poliéster/algodón",
+    "Puntilla de bolillo en algodón"
+  ],
+  "fotos": [
+    "fotos/ofelia-portada.jpg",
+    "fotos/ofelia-02.jpg",
+    "fotos/ofelia-03.jpg"
+  ]
+}

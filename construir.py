@@ -59,12 +59,20 @@ def leer_productos():
                               float(p.get('orden') or 999), p['nombre']))
     return prods
 
+def etiqueta(p):
+    if p['categoria']=='Picos':
+        return 'Pañoletas' if 'PAÑOLETA' in p['nombre'].upper() else 'Picos'
+    return p['categoria']
+
+def pagina_nombre(p):
+    return 'Picos y pañoletas' if p['categoria']=='Picos' else p['categoria']
+
 def tarjeta(p):
     estado = p['estado']
     return (f'<a class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500" href="{p["archivo"]}">'
             f'<div class="aspect-[4/5] overflow-hidden relative"><img alt="{e(p["nombre"])}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" style="object-position:{e(p.get("portada_posicion") or "50% 10%")}" src="{e(p["fotos"][0])}">'
             f'<div class="absolute top-4 left-4"><span class="px-3 py-1 rounded-full text-xs uppercase tracking-wider font-medium {ESTADO_TARJETA.get(estado, ESTADO_TARJETA["Disponible"])}">{e(estado)}</span></div></div>'
-            f'<div class="p-6"><span class="text-xs uppercase tracking-wider text-brand-gold font-medium">{e(p["categoria"])}</span>'
+            f'<div class="p-6"><span class="text-xs uppercase tracking-wider text-brand-gold font-medium">{e(etiqueta(p))}</span>'
             f'<h3 class="text-lg font-bold text-brand-brown mt-1 group-hover:text-brand-wine transition-colors" style="font-family: Georgia, serif;">{e(p["nombre"])}</h3>'
             f'<p class="text-brand-brown/50 text-sm mt-2 line-clamp-2">{e(p.get("descripcion") or "")}</p>'
             f'<div class="flex items-center justify-between mt-4 pt-4 border-t border-brand-cream"><span class="text-xl font-bold text-brand-wine">{e(p["precio"])}</span>'
@@ -109,10 +117,10 @@ def ficha(p):
     caract = [c for c in (p.get('caracteristicas') or []) if c and c.strip()] or (CARACT_ZAG if p['categoria'] == 'Zagalejos' else CARACT)
     return (
         f'<div class="pt-28 pb-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">'
-        f'<a class="inline-flex items-center gap-2 text-brand-brown/60 hover:text-brand-wine transition-colors mb-8 text-sm" href="{p["pagina_cat"]}">{BACK}Volver a {e(p["categoria"])}</a>'
+        f'<a class="inline-flex items-center gap-2 text-brand-brown/60 hover:text-brand-wine transition-colors mb-8 text-sm" href="{p["pagina_cat"]}">{BACK}Volver a {e(pagina_nombre(p))}</a>'
         f'<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12"><div class="space-y-4" data-gallery=\'{e(json.dumps(gal))}\'>'
         f'<div class="relative bg-white rounded-2xl overflow-hidden shadow-sm group"><img alt="{alts[0]}" class="w-full h-auto object-contain transition-opacity duration-300" data-gal="main" src="{e(gal[0])}">{(f'<video class="w-full block bg-black object-contain" data-gal="video" controls playsinline preload="none" poster="{e(vposter)}" hidden></video>' if vid else '')}{nav}</div>{thumbs}</div>'
-        f'<div class="lg:pt-4"><span class="text-xs uppercase tracking-widest text-brand-gold font-semibold">{p["grupo"]} · {e(p["categoria"])}</span>'
+        f'<div class="lg:pt-4"><span class="text-xs uppercase tracking-widest text-brand-gold font-semibold">{p["grupo"]} · {e(etiqueta(p))}</span>'
         f'<h1 class="text-3xl sm:text-4xl font-bold text-brand-brown mt-2 mb-4" style="font-family: Georgia, serif;">{name}</h1>'
         f'<div class="flex items-center gap-4 mb-6"><span class="text-3xl font-bold text-brand-wine">{e(p["precio"])}</span>'
         f'<span class="px-3 py-1 rounded-full text-xs uppercase tracking-wider font-medium {ESTADO_FICHA.get(p["estado"], ESTADO_FICHA["Disponible"])}">{e(p["estado"])}</span></div>'

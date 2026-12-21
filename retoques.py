@@ -118,8 +118,8 @@ MENU = [
 # 30-nov: "pico" o "punta" para que Google encuentre los picos con las dos palabras
 META_VIEJA = '<meta name="description" content="Los zagalejos de la agüela. Taller propio en Murcia. Piezas únicas, con detalles hechos a mano. Tú eliges telas y detalles.">'
 PICOS_PAGINA = [
-    ('<title>Picos — Zaragüela</title>', '<title>Picos y puntas de huertana — Zaragüela</title>'),
-    (META_VIEJA, '<meta name="description" content="Picos de huertana (también llamados puntas) hechos en nuestro taller de Murcia, con su puntilla. Combínalos con tu zagalejo y tu delantal para el Bando de la Huerta.">'),
+    ('<title>Picos — Zaragüela</title>', '<title>Picos y pañoletas de huertana — Zaragüela</title>'),
+    (META_VIEJA, '<meta name="description" content="Picos (también llamados puntas) y pañoletas de huertana, hechos en nuestro taller de Murcia, con su puntilla. Combínalos con tu zagalejo y tu delantal para el Bando de la Huerta.">'),
 ]
 FICHA_PICO_META = '<meta name="description" content="Pico de huertana (punta) hecho en nuestro taller de Murcia, con su puntilla. Combínalo con tu zagalejo y tu delantal.">'
 

@@ -1,0 +1,19 @@
+{
+  "nombre": "PAÑOLETA NATURAL",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "60€",
+  "orden": 102,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Lino en su tono natural y puntilla a juego: una pañoleta luminosa y sencilla, que deja todo el protagonismo al zagalejo.\n\nAquí la ves con EUGENIA.",
+  "caracteristicas": [
+    "Pañoleta, redondeada por la espalda",
+    "Tejido 100 % lino",
+    "Puntilla de bolillo en algodón mercerizado, en color natural"
+  ],
+  "fotos": [
+    "fotos/eugenia-01.jpg",
+    "fotos/eugenia-03.jpg"
+  ]
+}

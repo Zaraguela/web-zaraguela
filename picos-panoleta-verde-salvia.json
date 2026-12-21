@@ -1,0 +1,21 @@
+{
+  "nombre": "PAÑOLETA VERDE SALVIA",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "60€",
+  "orden": 101,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Verde salvia y puntilla tostada: una pañoleta serena, de las que se quedan en la memoria. Con flores pequeñas en el zagalejo, luce todavía más.\n\nAquí la ves con REMEDIOS.",
+  "caracteristicas": [
+    "Pañoleta, redondeada por la espalda",
+    "Tejido de viscosa con plumeti de hilos de lúrex",
+    "Puntilla de bolillo en algodón"
+  ],
+  "fotos": [
+    "fotos/remedios-05.jpg",
+    "fotos/remedios-03.jpg",
+    "fotos/remedios-01.jpg",
+    "fotos/remedios-10.jpg"
+  ]
+}

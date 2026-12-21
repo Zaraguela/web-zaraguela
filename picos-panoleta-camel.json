@@ -1,0 +1,22 @@
+{
+  "nombre": "PAÑOLETA CAMEL",
+  "categoria": "Picos",
+  "estado": "Disponible",
+  "precio": "60€",
+  "orden": 100,
+  "destacado": false,
+  "oculto": false,
+  "descripcion": "Camel cálido con puntilla blanca: una pañoleta que combina con todo, del teja más vivo al azul más sereno. Cambia de carácter con cada zagalejo, y por eso te la enseñamos con varios.\n\nAquí la ves con FERMINA, VIRTUDES, AZAHARA y las 4 MARÍAS AL ATARDECER.",
+  "caracteristicas": [
+    "Pañoleta, redondeada por la espalda",
+    "Tejido de lana fresca",
+    "Puntilla y entredós de bolillo en algodón"
+  ],
+  "fotos": [
+    "fotos/fermina-02.jpg",
+    "fotos/virtudes-02.jpg",
+    "fotos/azahara-portada.jpg",
+    "fotos/4-marias-al-atardecer-09.jpg",
+    "fotos/fermina-03.jpg"
+  ]
+}
